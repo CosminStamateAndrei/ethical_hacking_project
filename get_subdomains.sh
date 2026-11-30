@@ -18,5 +18,6 @@ OUT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)/sensitive_data"
 mkdir -p "$OUT_DIR"
 
 # "${harvester[@]}" -d bunq.com -b crtsh,bing,duckduckgo -f "$OUT_DIR/subdomains.json"
+# Can also use "${harvester[@]}" -d bunq.com -b all -f "$OUT_DIR/subdomains.json"
 "${harvester[@]}" -d bunq.com -b crtsh,duckduckgo -f "$OUT_DIR/subdomains.json"
 
